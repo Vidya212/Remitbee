@@ -1,0 +1,45 @@
+/* Global styles and responsive tweaks */
+
+body {
+  margin: 0;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  background: #f7fafc;
+  color: #1f2937;
+}
+
+/* Simple container padding */
+.MuiContainer-root {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Small card adjustments - keep consistent look */
+.user-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(31, 41, 55, 0.12);
+}
+
+/* Search input container */
+.search-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+/* Ensure cards wrap nicely on small screens */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* Small screen tweaks */
+@media (max-width: 480px) {
+  .MuiTypography-h4 {
+    font-size: 1.3rem;
+  }
+}
